@@ -53,7 +53,9 @@ export default function App() {
       </main>
       <footer>
         <div className="container stack" style={{ textAlign: 'center' }}>
-          <div className="made-by">Made with <span aria-label="love" role="img">❤️</span> by <b>Anurag</b></div>
+          <div className="made-by">
+            Made with <span aria-label="love" role="img">❤️</span> by <b>Team GrocerAI</b>
+          </div>
           <div className="small">© GrocerAI — Smarter Choices. Fresher Living.</div>
         </div>
       </footer>
